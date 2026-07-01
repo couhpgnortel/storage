@@ -1,0 +1,21 @@
+add-gui:
+  # CHEST co the tuy chinh size. Cac type khac dung size mac dinh cua Minecraft.
+  # Vi du: CHEST, DISPENSER, DROPPER, HOPPER, BARREL.
+  type: DISPENSER
+  title: "&8[#FFDDAA&lSKYFREE&8] | Thêm Item"
+  size: 27
+  input-slots: [4]
+  buttons:
+    back:
+      slot: 7
+      material: BARRIER
+      name: "&8[#99CCFFQuay Lại&8] "
+      lore:
+        - ""
+        - " &7Bấm để quay lại. "
+        - ""
+  decorations:
+    border:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: [0-3, 5-8]

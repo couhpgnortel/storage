@@ -1,0 +1,119 @@
+settings:
+  save-delay-ticks: 60
+  pickup:
+    enabled: true
+  mining:
+    enabled: true
+    actionbar:
+      enabled: true
+      text: "&8[&a+{amount}&8] &f{mineral} &8| &a/kho &fđể xem chi tiết"
+    title:
+      enabled: false
+      title: "&a+{amount} {mineral}"
+      subtitle: "&7Da luu vao /kho"
+      fade-in: 5
+      stay: 20
+      fade-out: 5
+
+actions:
+  left-click:
+    withdraw: 1
+  right-click:
+    withdraw: 64
+  shift-left-click:
+    withdraw: -1
+  shift-right-click:
+    deposit: -1
+
+sell:
+  enabled: true
+  actions:
+    left-click: 1
+    right-click: 64
+    shift-left-click: -1
+    shift-right-click: -1
+  # Gia tren moi item. Item khong co gia se khong bi ban.
+  prices:
+    COBBLESTONE: 0.5
+    COAL: 2.0
+    LAPIS_LAZULI: 2.0
+    REDSTONE: 2.0
+    COPPER_INGOT: 4.0
+    IRON_INGOT: 5.0
+    GOLD_INGOT: 8.0
+    DIAMOND: 50.0
+    EMERALD: 60.0
+    NETHERITE_INGOT: 500.0
+    RAW_COPPER: 3.0
+    RAW_IRON: 4.0
+    RAW_GOLD: 6.0
+    IRON_BLOCK: 45.0
+    GOLD_BLOCK: 72.0
+    DIAMOND_BLOCK: 450.0
+    EMERALD_BLOCK: 540.0
+    NETHERITE_BLOCK: 4500.0
+
+mineral-lore:
+  - ""
+  #  - " &7Thông tin kho chứa"
+  #  - " &7của item này:"
+  #  - ""
+  - "  #BBEEDD⛏ #BBEEDD{balance} "
+  - ""
+  - " #FF7777Trái: &7Rút {left} item"
+  - " #FF7777Phải: &7Rút {right} item"
+  - " #FF7777Shift Trái: &7Rút hết"
+  - " #FF7777Shift Phải: &7Thêm hết "
+  - ""
+
+allow-minerals:
+  mineral-slots: [20-24, 29-33]
+  minerals:
+    - COBBLESTONE
+    - COAL
+    - LAPIS_LAZULI
+    - REDSTONE
+    - COPPER_INGOT
+    - IRON_INGOT
+    - GOLD_INGOT
+    - DIAMOND
+    - EMERALD
+    - NETHERITE_INGOT
+    - RAW_COPPER
+    - RAW_IRON
+    - RAW_GOLD
+    - IRON_BLOCK
+    - GOLD_BLOCK
+    - DIAMOND_BLOCK
+    - EMERALD_BLOCK
+    - NETHERITE_BLOCK
+    - PUMPKIN
+    - MELON
+    - WHEAT
+    - CARROT
+    - POTATO
+
+deny-minerals:
+  - BEDROCK
+  - BARRIER
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+
+display-minerals:
+  COBBLESTONE: ""
+  COAL: ""
+  LAPIS_LAZULI: ""
+  REDSTONE: ""
+  COPPER_INGOT: ""
+  IRON_INGOT: ""
+  GOLD_INGOT: ""
+  DIAMOND: ""
+  EMERALD: ""
+  RAW_COPPER: ""
+  RAW_IRON: ""
+  RAW_GOLD: ""
+  IRON_BLOCK: ""
+  GOLD_BLOCK: ""
+  DIAMOND_BLOCK: ""
+  EMERALD_BLOCK: ""

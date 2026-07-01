@@ -1,0 +1,28 @@
+levels:
+  1:
+    chance: 10
+    multiplier: 2
+  2:
+    chance: 15
+    multiplier: 2.5
+  3:
+    chance: 20
+    multiplier: 3
+
+item:
+  lore:
+    - "&8&m----------------"
+    - "&aLucky &f{level}"
+    - "&7Nhan them: &fx{multiplier}"
+    - "&7Ti le: &f{chance}%"
+
+remove:
+  reset-name: false
+
+messages:
+  usage: "&cDung: /storage lucky <level/remove>"
+  player-only: "&cLenh nay chi dung duoc trong game."
+  invalid-level: "&cLevel khong hop le. Co the dung: {levels}"
+  invalid-tool: "&cHay cam cup tren tay."
+  applied: "&aDa gan Lucky {level} &7(x{multiplier}, {chance}%)."
+  removed: "&aDa xoa Lucky khoi cup."

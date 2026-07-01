@@ -1,0 +1,33 @@
+levels:
+  1:
+    radius: 1
+    chance: 35
+  2:
+    radius: 2
+    chance: 25
+  3:
+    radius: 3
+    chance: 15
+
+item:
+  lore:
+    - "&8&m----------------"
+    - "&eExplosion &f{level}"
+    - "&7Dao no: &f{size}x{size}"
+    - "&7Ban kinh: &f{radius}"
+    - "&7Ti le no: &f{chance}%"
+
+remove:
+  reset-name: false
+
+blocks:
+  # Bat physics khi block bi dao no thanh AIR de plugin generator nhu oregen co the tao block moi.
+  apply-physics: true
+
+messages:
+  usage: "&cDung: /storage explosion <level/remove>"
+  player-only: "&cLenh nay chi dung duoc trong game."
+  invalid-level: "&cLevel khong hop le. Co the dung: {levels}"
+  invalid-tool: "&cHay cam cup tren tay."
+  applied: "&aDa gan Explosion {level} &7({size}x{size}, {chance}%)."
+  removed: "&aDa xoa Explosion khoi cup."

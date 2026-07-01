@@ -1,0 +1,21 @@
+name: storage
+version: 1.0
+main: letrongphuoc.storage.storage
+api-version: '1.20'
+author: letrongphuoc
+softdepend: [MMOItems, Vault]
+commands:
+  kho:
+    usage: /kho [sell|filter|toggle]
+  storage:
+    usage: /storage reload | /storage add <material/*> <amount> <player/*> | /storage remove <material/*> <amount/*> <player/*> | /storage explosion <level/remove> | /storage lucky <level/remove>
+    permission: storage.admin
+permissions:
+  storage.use:
+    default: true
+  storage.admin:
+    default: op
+  storage.sell:
+    default: true
+  storage.filter:
+    default: true

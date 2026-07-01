@@ -1,0 +1,68 @@
+filter-gui:
+  type: CHEST
+  title: "&8[#FFDDAA&lSKYFREE&8] | Lọc"
+  size: 54
+  item-slots: [20-24, 29-33]
+  item-lore:
+    - ""
+    - " #BBEEDD⛏ #BBEEDD{balance}"
+    - ""
+    - " #FF7777Click: &7Xóa khỏi kho."
+    - " #FF7777Shift Click: &7Xóa khỏi kho "
+    - " &7nếu còn số lượng trong kho."
+    - ""
+  buttons:
+    back:
+      slot: 45
+      material: BARRIER
+      name: "&8[#99CCFFQuay Lại&8] "
+      lore:
+        - ""
+        - " &7Bấm để quay lại. "
+        - ""
+    add:
+      slot: 49
+      material: CHEST
+      name: "&8[&a≈&8] &aThêm"
+      lore:
+        - ""
+        - " &7Thêm vật liệu mới "
+        - " &7vào kho chứa."
+        - ""
+    sort:
+      slot: 51
+      material: HOPPER
+      name: "&eSap xep"
+      lore:
+        - "&7Dang: &f{sort-mode}"
+    previous:
+      slot: 48
+      material: ARROW
+      name: "&8[#99CCFFQuay Lại&8] "
+      lore:
+        - ""
+        - "  #99CCFF◀ Trang {previous-page}"
+        - "  &7◀ Trang {page}"
+        - ""
+        - " &7Bấm để chọn. "
+        - ""
+    next:
+      slot: 50
+      material: ARROW
+      name: "&8[#99CCFFTiếp Theo&8] "
+      lore:
+        - ""
+        - " &7▶ Trang {page}"
+        - " #99CCFF▶ Trang {next-page}"
+        - ""
+        - " &7Bấm để chọn. "
+        - ""
+  decorations:
+    border:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: [0-8, 45-53]
+    line:
+      material: LIME_STAINED_GLASS_PANE
+      name: " "
+      slots: [18, 26, 27, 35]

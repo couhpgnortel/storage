@@ -1,0 +1,66 @@
+sell-gui:
+  type: CHEST
+  title: "&8[#FFDDAA&lSKYFREE&8] | Bán Khoáng Sản"
+  size: 54
+  item-slots: [20-24, 29-33]
+  item-lore:
+    - ""
+    - " #BBEEDD⛏ #BBEEDD{balance}"
+    - ""
+    - " #BBEEDD⛏ 1 &8= &a{price} "
+    #    - " #BBEEDD⛏ {balance} &8= &a{total} "
+    - ""
+    - " #FF7777Trái: &7Bán {sell-left} item"
+    - " #FF7777Phải: &7Bán {sell-right} item"
+    - " #FF7777Shift Click: &7Bán hết "
+    - ""
+  buttons:
+    back:
+      slot: 45
+      material: BARRIER
+      name: "&cQuay lai"
+      lore:
+        - "&7Tro ve /kho."
+    sell-all:
+      slot: 49
+      material: EMERALD
+      name: "&aBan tat ca"
+      lore:
+        - "&7Ban toan bo item co gia trong kho."
+    sort:
+      slot: 51
+      material: HOPPER
+      name: "&eSap xep"
+      lore:
+        - "&7Dang: &f{sort-mode}"
+    previous:
+      slot: 48
+      material: ARROW
+      name: "&8[#99CCFFQuay Lại&8] "
+      lore:
+        - ""
+        - "  #99CCFF◀ Trang {previous-page}"
+        - "  &7◀ Trang {page}"
+        - ""
+        - " &7Bấm để chọn. "
+        - ""
+    next:
+      slot: 50
+      material: ARROW
+      name: "&8[#99CCFFTiếp Theo&8] "
+      lore:
+        - ""
+        - " &7▶ Trang {page}"
+        - " #99CCFF▶ Trang {next-page}"
+        - ""
+        - " &7Bấm để chọn. "
+        - ""
+  decorations:
+    border:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: [0-8, 45-53]
+    line:
+      material: LIME_STAINED_GLASS_PANE
+      name: " "
+      slots: [18, 26, 27, 35]

@@ -1,0 +1,77 @@
+gui:
+  title: "&8[#FFDDAA&lSKYFREE&8] | Kho Lưu Trữ"
+  size: 54
+  buttons:
+    sort:
+      slot: 45
+      material: HOPPER
+      name: "&8[&e⇄&8] &eSắp xếp"
+      lore:
+        - ""
+        - " &7Hiện tại: &f{sort-mode} "
+        - ""
+    sell:
+      slot: 53
+      material: CHEST_MINECART
+      name: "&8[&a$&8] &aBán"
+      lore:
+        - ""
+        - " &7Bán những vật liệu "
+        - " &7trong kho chứa."
+        - ""
+    filter:
+      slot: 46
+      material: HOPPER
+      name: "&8[#FF7777-&8] #FF7777Lọc"
+      lore:
+        - ""
+        - " &7Xóa những vật liệu "
+        - " &7trong kho."
+        - ""
+        - " &7Đang có: #FF7777{filter-count} "
+        - ""
+    info:
+      slot: 49
+      material: SIGN
+      name: "&8[&a{owner}&8] "
+      lore:
+        - ""
+        #        - " &7So loai item: &f{types}"
+        #        - " &7Item co the ban: &f{sellable}"
+        #        - " &7So loai co gia: &f{sellable-types}"
+        - " &7Tổng item: #BBEEDD{total} ⛏ "
+        - ""
+        - " &7Trang: #99CCFF{page} &8/ #99CCFF{pages} "
+        - ""
+  pages:
+    previous:
+      slot: 48
+      material: ARROW
+      name: "&8[#99CCFFQuay Lại&8] "
+      lore:
+        - ""
+        - "  #99CCFF◀ Trang {previous-page}"
+        - "  &7◀ Trang {page}"
+        - ""
+        - " &7Bấm để chọn. "
+        - ""
+    next:
+      slot: 50
+      material: ARROW
+      name: "&8[#99CCFFTiếp Theo&8] "
+      lore:
+        - ""
+        - " &7▶ Trang {page}"
+        - " #99CCFF▶ Trang {next-page}"
+        - ""
+        - " &7Bấm để chọn. "
+        - ""
+  decorations:
+    border:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: [0-8, 46-53]
+    line:
+      material: LIME_STAINED_GLASS_PANE
+      name: " "
+      slots: [18, 26, 27, 35]
